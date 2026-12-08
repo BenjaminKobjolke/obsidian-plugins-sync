@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+config.ini
+coding-rules.json
+.claude/settings.local.json
+graphify-out/
+src/graphify-out/
+.claude/
+claude-plans/
+/PLAN_*.md
+/tickets/
+tmp/commit_msg.tmp
